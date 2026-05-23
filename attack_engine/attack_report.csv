@@ -1,0 +1,8 @@
+timestamp,username,password_tested,status,http_status,response_time_ms,user_agent,x_forwarded_for,error
+2026-05-23T10:48:59,student1,password123,SUCCESS,200,11,Mozilla/5.0 Chrome,not_used,
+2026-05-23T10:48:59,admin,admin123,FAILED,401,15,Mozilla/5.0 Chrome,not_used,
+2026-05-23T10:48:59,student2,qwerty123,SUCCESS,200,8,Mozilla/5.0 Chrome,not_used,
+2026-05-23T10:48:59,demo,demo123,SUCCESS,200,8,Mozilla/5.0 Chrome,not_used,
+2026-05-23T10:48:59,test,test123,SUCCESS,200,8,Mozilla/5.0 Chrome,not_used,
+2026-05-23T10:48:59,alice,alice123,SUCCESS,200,7,Mozilla/5.0 Chrome,not_used,
+2026-05-23T10:48:59,bob,bob123,SUCCESS,200,7,Mozilla/5.0 Chrome,not_used,

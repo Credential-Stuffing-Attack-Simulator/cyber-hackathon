@@ -1,0 +1,7 @@
+2026-05-23T10:48:59,none,admin,127.0.0.1,127.0.0.1,not_present,Mozilla/5.0 Chrome,False,LOGIN_FAILED,INVALID_CREDENTIALS
+
+2026-05-23T10:48:59,none,student2,127.0.0.1,127.0.0.1,not_present,Mozilla/5.0 Chrome,True,LOGIN_SUCCESS,VALID_CREDENTIALS
+2026-05-23T10:48:59,none,demo,127.0.0.1,127.0.0.1,not_present,Mozilla/5.0 Chrome,True,LOGIN_SUCCESS,VALID_CREDENTIALS
+2026-05-23T10:48:59,none,test,127.0.0.1,127.0.0.1,not_present,Mozilla/5.0 Chrome,True,LOGIN_SUCCESS,VALID_CREDENTIALS
+2026-05-23T10:48:59,none,alice,127.0.0.1,127.0.0.1,not_present,Mozilla/5.0 Chrome,True,LOGIN_SUCCESS,VALID_CREDENTIALS
+2026-05-23T10:48:59,none,bob,127.0.0.1,127.0.0.1,not_present,Mozilla/5.0 Chrome,True,LOGIN_SUCCESS,VALID_CREDENTIALS

@@ -1,0 +1,133 @@
+{
+    "project": "Credential Stuffing Attack Simulator",
+    "mitre_attack": "T1110.004 - Credential Stuffing",
+    "target": "http://127.0.0.1:5000/login?mode=none",
+    "profile": "baseline",
+    "total_attempts": 7,
+    "successful_logins": 6,
+    "blocked_attempts": 0,
+    "failed_attempts": 1,
+    "error_attempts": 0,
+    "compromised_test_accounts": [
+        {
+            "username": "student1",
+            "password": "password123"
+        },
+        {
+            "username": "student2",
+            "password": "qwerty123"
+        },
+        {
+            "username": "demo",
+            "password": "demo123"
+        },
+        {
+            "username": "test",
+            "password": "test123"
+        },
+        {
+            "username": "alice",
+            "password": "alice123"
+        },
+        {
+            "username": "bob",
+            "password": "bob123"
+        }
+    ],
+    "bypass_demonstration": {
+        "ip_based_rate_limit_bypass": false,
+        "user_agent_rotation": false,
+        "random_timing_delay": false,
+        "note": "Bypass works only against intentionally weak local lab rate limiters."
+    },
+    "recommended_mitigations": [
+        "Use username-based rate limiting in addition to IP-based rate limiting",
+        "Do not blindly trust X-Forwarded-For or X-Real-IP headers",
+        "Only trust proxy headers from known reverse proxies",
+        "Apply progressive delays after repeated failed attempts",
+        "Trigger CAPTCHA after suspicious login behavior",
+        "Use device fingerprinting to detect repeated attempts from the same device",
+        "Use adaptive authentication for risky login attempts",
+        "Enable MFA for all user accounts",
+        "Send authentication logs to SIEM for correlation"
+    ],
+    "attempts": [
+        {
+            "timestamp": "2026-05-23T10:48:59",
+            "username": "student1",
+            "password_tested": "password123",
+            "status": "SUCCESS",
+            "http_status": 200,
+            "response_time_ms": 11,
+            "user_agent": "Mozilla/5.0 Chrome",
+            "x_forwarded_for": "not_used",
+            "error": ""
+        },
+        {
+            "timestamp": "2026-05-23T10:48:59",
+            "username": "admin",
+            "password_tested": "admin123",
+            "status": "FAILED",
+            "http_status": 401,
+            "response_time_ms": 15,
+            "user_agent": "Mozilla/5.0 Chrome",
+            "x_forwarded_for": "not_used",
+            "error": ""
+        },
+        {
+            "timestamp": "2026-05-23T10:48:59",
+            "username": "student2",
+            "password_tested": "qwerty123",
+            "status": "SUCCESS",
+            "http_status": 200,
+            "response_time_ms": 8,
+            "user_agent": "Mozilla/5.0 Chrome",
+            "x_forwarded_for": "not_used",
+            "error": ""
+        },
+        {
+            "timestamp": "2026-05-23T10:48:59",
+            "username": "demo",
+            "password_tested": "demo123",
+            "status": "SUCCESS",
+            "http_status": 200,
+            "response_time_ms": 8,
+            "user_agent": "Mozilla/5.0 Chrome",
+            "x_forwarded_for": "not_used",
+            "error": ""
+        },
+        {
+            "timestamp": "2026-05-23T10:48:59",
+            "username": "test",
+            "password_tested": "test123",
+            "status": "SUCCESS",
+            "http_status": 200,
+            "response_time_ms": 8,
+            "user_agent": "Mozilla/5.0 Chrome",
+            "x_forwarded_for": "not_used",
+            "error": ""
+        },
+        {
+            "timestamp": "2026-05-23T10:48:59",
+            "username": "alice",
+            "password_tested": "alice123",
+            "status": "SUCCESS",
+            "http_status": 200,
+            "response_time_ms": 7,
+            "user_agent": "Mozilla/5.0 Chrome",
+            "x_forwarded_for": "not_used",
+            "error": ""
+        },
+        {
+            "timestamp": "2026-05-23T10:48:59",
+            "username": "bob",
+            "password_tested": "bob123",
+            "status": "SUCCESS",
+            "http_status": 200,
+            "response_time_ms": 7,
+            "user_agent": "Mozilla/5.0 Chrome",
+            "x_forwarded_for": "not_used",
+            "error": ""
+        }
+    ]
+}
